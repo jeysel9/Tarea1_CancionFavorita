@@ -8,7 +8,8 @@ app.get("/", (req, res) => {
     res.json({
         nombre: "Jeysel Lilibeth Peralta Soto",
         cancion: "Where are you now",
-        artista: "Lost Frequencies"
+        artista: "Lost Frequencies",
+        version: "1.0"
     });
 });
 
