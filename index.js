@@ -7,7 +7,8 @@ const PORT = 3000;
 app.get("/", (req, res) => {
     res.json({
         nombre: "Jeysel Lilibeth Peralta Soto",
-        cancion: "Where are you now"
+        cancion: "Where are you now",
+        artista: "Lost Frequencies"
     });
 });
 
