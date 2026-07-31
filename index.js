@@ -9,7 +9,7 @@ app.get("/", (req, res) => {
         nombre: "Jeysel Lilibeth Peralta Soto",
         cancion: "Where are you now",
         artista: "Lost Frequencies",
-        version: "1.0"
+        version: "1.0.1"
     });
 });
 
